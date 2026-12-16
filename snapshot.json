@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-09",
-  "updatedAt": "2026-12-09T17:33:21.363Z",
-  "exportedAt": "2026-12-09T17:40:05.802Z",
+  "dataAsOf": "2026-12-16",
+  "updatedAt": "2026-12-16T15:00:31.280Z",
+  "exportedAt": "2026-12-16T15:05:04.206Z",
   "districtCode": "MI-10",
   "data": {
     "DISTRICT": {
@@ -272,7 +272,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "unconfirmed",
         "notes": "Reverses automatic-rejection requirement for missing/mismatched AV ballot stub numbers; ballots tabulated as 'challenged ballot' instead. Possible further appeal to MI Supreme Court (needsReview)."
       },
@@ -323,7 +323,7 @@
         "sourceType": "statutory",
         "hierarchyLevel": 3,
         "dateAccessed": "2026-07-09",
-        "lastVerified": "2026-12-09",
+        "lastVerified": "2026-12-16",
         "confidence": "unconfirmed"
       },
       "src-votingaccessforall-court-update": {
@@ -1865,17 +1865,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-09-mi10-auto",
-      "startedAt": "2026-12-09T17:33:16.993Z",
-      "completedAt": "2026-12-09T17:33:21.363Z",
+      "id": "run-2026-12-16-mi10-auto",
+      "startedAt": "2026-12-16T15:00:28.897Z",
+      "completedAt": "2026-12-16T15:00:31.280Z",
       "triggerType": "scheduled",
       "sourcesChecked": 11,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-09 for MI-10. Sources checked: 11. LLM verifications: 11. 2 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-16 for MI-10. Sources checked: 11. LLM verifications: 11. 2 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-16T17:33:21.363Z",
+    "NEXT_REFRESH_AT": "2026-12-23T15:00:31.280Z",
     "WEEKLY_REPORT": {
       "id": "wr-mi10-2026-w28",
       "periodStart": "2026-07-09",
